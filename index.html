@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+          body {
+            background: linear-gradient(#17152e, #49365c);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+             }  
+             .flower {
+                position: relative;
+                width: 200px;
+                height: 260px;
+                animation: glow 2s infinite alternate;
+                 }  
+                 .petal {
+                    position: absolute;
+                    width: 55px;
+                    height: 100px;
+                    background: linear-gradient(#e2e7e7, #c4c4bc, #c8cac1);
+                    border-radius: 50% 50% 50% 50%;
+                    left: 72px;
+                    top: 30px;
+                    transform-origin: bottom center;
+                    box-shadow: 0 0 20px #ffd95b;
+
+                 }
+
+                 .p1 { transform: rotate(0deg);}
+                 .p2 { transform: rotate(60deg);}
+                 .p3 { transform: rotate(120deg);}
+                 .p4 { transform: rotate(180deg);}
+                 .p5 { transform: rotate(240deg);}
+                 .p6 { transform: rotate(300deg);}
+
+                 .center {
+                    position: absolute;
+                    width: 35px;
+                    height: 35px;
+                    background: #fff5a6;
+                    border-radius: 50%;
+                    top: 105px;
+                    left: 82.5px;
+                    box-shadow: 0 0 35px gold;
+                 }
+
+                 .stem {
+                    position:absolute;
+                    width: 7px;
+                    height: 110px;
+                    background: #4b9b54;
+                    top: 150px;
+                    left: 97px;
+                 }
+                
+                 .leaf {
+                    position: absolute;
+                    width: 7px;
+                    height: 110px;
+                    background: #4b9b54;
+                    border-radius: 100% 0 100% 0;
+                    top: 190px;
+                    left: 100px;
+                 }
+
+                 @keyframes glow {
+                    from { transform: scale(0.7);}
+                    to { transform: scale(1.1);}
+                 }       
+        </style>
+    </head>
+    <body>
+        <div class="flower">
+            <div class="stem"></div>
+            <div class="leaf"></div>
+            <div class="petal p1"></div>
+            <div class="petal p2"></div>
+            <div class="petal p3"></div>
+            <div class="petal p4"></div>
+            <div class="petal p5"></div>
+            <div class="petal p6"></div>
+            <div class="center"></div>
+            
+        </div>
+    </body>
+</html>
